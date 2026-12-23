@@ -1,15 +1,44 @@
-### Hi there 👋, Arman Ahmed
-#### Web Developer & Digital Marketer
-![Web Developer & Digital Marketer](https://scontent.fzyl2-2.fna.fbcdn.net/v/t39.30808-6/514279983_1232299218638784_7212045438396216779_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=t8bTGqBUVDcQ7kNvwG8H4Dr&_nc_oc=Adm68mQMavPcJ8DSgQ1rq5-WrqSuXAy9eRmhqA7hOQYlWj0HU1_5YjsiYw-Dv9RepC8&_nc_zt=23&_nc_ht=scontent.fzyl2-2.fna&_nc_gid=pAv-6JwxoMqauvGJ3kynAg&oh=00_AfcaJOsPk6PaJv-2vwnNaRg8QybqLeoTF3gV9TVZY39LFg&oe=69096F14)
+# Hi, I'm Arman Ahmed 👋
 
-I'm Arman Ahmed, a passionate Web Developer and Digital Marketer with expertise in building modern, SEO-friendly WordPress websites. Over the years, I've helped clients and businesses establish their online presence, improve website performance, and grow through result-driven digital marketing strategies.
+**Web Developer & SEO Specialist** based in Bangladesh, working remotely.
 
-Skills: HTML / CSS / JS / BOOTSTRAP / WORDPRESS / MARKETING & SEO / Google Ads / Facebook Ad Campaign
+I build responsive, easy-to-manage websites with strong technical SEO foundations and reliable tracking. WordPress is my main platform. I also run my own online store, [Yellow Shop](https://yellowshop.com.bd/), so I know the practical side of running a business online.
 
-- 🔭 I’m currently working on Pyonet 
-- 🌱 I’m currently learning JS 
-- 💬 Ask me about Web Developer & Digital Marketer 
+## What I do
 
+- **Web design & development:** WordPress sites, landing pages, redesigns and Figma to WordPress
+- **Technical SEO:** site audits, on-page SEO, Core Web Vitals and site migrations
+- **eCommerce websites:** WooCommerce stores, payment gateways and eCommerce tracking
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/https://github.com/armanthecreator)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/https://www.linkedin.com/in/armanthecreator//)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/https://www.facebook.com/armanthecreator/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/https://www.instagram.com/armanthecreatorofficial//)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg' alt='YouTube' height='40'>](https://www.youtube.com/channel/https://www.youtube.com/@ArmanTheCreator)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](https://armanthecreator.xyz/)  
+## Tools I work with
 
+| Area | Tools |
+|---|---|
+| WordPress | Elementor Pro, Crocoblock / JetEngine, WooCommerce, ACF, Gutenberg |
+| Front end | HTML, CSS, Bootstrap, JavaScript / jQuery |
+| SEO | Google Search Console, Rank Math, Yoast SEO |
+| Tracking | GA4, Google Tag Manager, Meta Pixel, Conversions API, Stape |
+| Hosting | cPanel, Cloudflare, DNS |
+
+I also work with PHP, Git and AI-assisted development.
+
+## Selected projects
+
+### [MediBridge](https://github.com/armanthecreator/medibridge)
+
+A responsive healthcare landing page with service, doctor, testimonial and FAQ sections. Built with HTML, CSS and Bootstrap 5.
+
+<a href="https://github.com/armanthecreator/medibridge"><img src="assets/medibridge.png" alt="MediBridge healthcare landing page" width="720"></a>
+
+### Earlier practice projects
+
+These are from 2022, when I was learning front-end development.
+
+- [Bikroy listing page](https://github.com/armanthecreator/bikroy) and [Bikroy home page](https://github.com/armanthecreator/bikroyhome): practice recreations of a classifieds marketplace, in HTML, CSS and Bootstrap
+- [AppAmp](https://github.com/armanthecreator/AppAmp): a health tracker app landing page, in HTML, CSS and Bootstrap
+
+## Get in touch
+
+Have a website project in mind? Email me at [contact.developerarman.com@gmail.com](mailto:contact.developerarman.com@gmail.com).
+
+[Fiverr](https://www.fiverr.com/web_arman) · [LinkedIn](https://www.linkedin.com/in/armanthecreator)
