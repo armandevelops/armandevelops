@@ -24,18 +24,18 @@ I also work with PHP, Git and AI-assisted development.
 
 ## Selected projects
 
-### [MediBridge](https://github.com/armanthecreator/medibridge)
+### [MediBridge](https://github.com/armandevelops/medibridge)
 
 A responsive healthcare landing page with service, doctor, testimonial and FAQ sections. Built with HTML, CSS and Bootstrap 5.
 
-<a href="https://github.com/armanthecreator/medibridge"><img src="assets/medibridge.png" alt="MediBridge healthcare landing page" width="720"></a>
+<a href="https://github.com/armandevelops/medibridge"><img src="assets/medibridge.png" alt="MediBridge healthcare landing page" width="720"></a>
 
 ### Earlier practice projects
 
 These are from 2022, when I was learning front-end development.
 
-- [Bikroy listing page](https://github.com/armanthecreator/bikroy) and [Bikroy home page](https://github.com/armanthecreator/bikroyhome): practice recreations of a classifieds marketplace, in HTML, CSS and Bootstrap
-- [AppAmp](https://github.com/armanthecreator/AppAmp): a health tracker app landing page, in HTML, CSS and Bootstrap
+- [Bikroy listing page](https://github.com/armandevelops/bikroy) and [Bikroy home page](https://github.com/armandevelops/bikroyhome): practice recreations of a classifieds marketplace, in HTML, CSS and Bootstrap
+- [AppAmp](https://github.com/armandevelops/AppAmp): a health tracker app landing page, in HTML, CSS and Bootstrap
 
 ## Get in touch
 
